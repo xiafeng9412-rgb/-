@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <a class="brand" href="#hero" aria-label="回到首页">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="#works">作品</a></li>
+        <li><a href="#ai-works">AI作品</a></li>
+        <li><a href="#inspiration">灵感图</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <p class="eyebrow">Personal Portfolio</p>
+      <h1>你好，我是创作者。</h1>
+      <p class="hero-copy">图片放置好后，网站就有了完整内容：全屏封面负责第一眼氛围，作品板块展示项目封面，后续修改细节可以直接用自然语言告诉 AI 工具。</p>
+      <div class="hero-actions">
+        <a class="hero-action" href="#works">查看作品</a>
+        <a class="hero-link" href="https://www.xiafneg1230.art" target="_blank" rel="noreferrer">访问完整作品站</a>
+      </div>
+    </section>
+
+    <section class="works reveal-section" id="works" aria-labelledby="works-title">
+      <div class="section-heading">
+        <p class="eyebrow">Selected Works</p>
+        <h2 id="works-title">作品展示</h2>
+        <p>作品卡片已经接入图片封面，后续只需用自然语言描述想改的细节即可继续扩展。</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card reveal-card">
+          <div class="card-media">
+            <img src="https://www.xiafneg1230.art/assets/images/ip/2016387553699172352.jpeg" alt="品牌 IP 设计项目封面" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <span class="card-tag">IP Design</span>
+            <h3>品牌 IP 设计</h3>
+            <p>以完整作品图作为卡片封面，后续可以补充项目目标、角色分工和产出结果。</p>
+          </div>
+        </article>
+        <article class="work-card reveal-card">
+          <div class="card-media">
+            <img src="https://www.xiafneg1230.art/assets/images/creative/2012056410506006528.png" alt="产品创意视觉项目封面" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Creative</span>
+            <h3>产品创意视觉</h3>
+            <p>用真实图片替代占位块，让作品板块立即具备可浏览的视觉内容。</p>
+          </div>
+        </article>
+        <article class="work-card reveal-card">
+          <div class="card-media">
+            <img src="https://www.xiafneg1230.art/assets/images/composition/ChatGPT%20Image%202026%E5%B9%B46%E6%9C%8822%E6%97%A5%2018_00_15.png" alt="MCHOIX 视觉构成项目封面" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Composition</span>
+            <h3>MCHOIX 视觉构成</h3>
+            <p>保留卡片文案位置，便于用 AI 工具继续描述并调整标题、简介和布局细节。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ai-works reveal-section" id="ai-works" aria-labelledby="ai-works-title">
+      <div class="section-heading">
+        <p class="eyebrow">AI Artwork</p>
+        <h2 id="ai-works-title">AI作品</h2>
+        <p>这里用于集中展示 AI 图片资产；当本地图片放入项目后，可以继续替换或增加更多作品。</p>
+      </div>
+
+      <div class="ai-gallery" aria-label="AI作品图片墙">
+        <figure class="ai-frame reveal-card ai-frame-large">
+          <div class="image-slot">AI作品 01</div>
+          <figcaption>可替换为 C:\Users\Administrator\Desktop\AI作品 中的主视觉图片。</figcaption>
+        </figure>
+        <figure class="ai-frame reveal-card">
+          <div class="image-slot">AI作品 02</div>
+          <figcaption>预留方图展示位。</figcaption>
+        </figure>
+        <figure class="ai-frame reveal-card">
+          <div class="image-slot">AI作品 03</div>
+          <figcaption>预留竖图展示位。</figcaption>
+        </figure>
+      </div>
+
+      <a class="external-link" href="https://www.zcool.com.cn/u/15416013" target="_blank" rel="noreferrer">访问我的站酷主页</a>
+    </section>
+
+    <section class="inspiration reveal-section" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="section-heading">
+        <p class="eyebrow">Visual References</p>
+        <h2 id="inspiration-title">站点图片展示</h2>
+        <p>从 xiafneg1230.art 选取视觉作品图，作为作品集首页的图片展示模块。</p>
+      </div>
+
+      <div class="source-gallery">
+        <figure class="source-card reveal-card source-card-wide">
+          <img src="https://www.xiafneg1230.art/assets/images/ip/2016387553699172352.jpeg" alt="品牌 IP 设计作品图" loading="lazy" />
+          <figcaption>品牌 IP 设计</figcaption>
+        </figure>
+        <figure class="source-card reveal-card">
+          <img src="https://www.xiafneg1230.art/assets/images/creative/2012056410506006528.png" alt="产品创意视觉作品图" loading="lazy" />
+          <figcaption>产品创意视觉</figcaption>
+        </figure>
+        <figure class="source-card reveal-card source-card-tall">
+          <img src="https://www.xiafneg1230.art/assets/images/composition/ChatGPT%20Image%202026%E5%B9%B46%E6%9C%8822%E6%97%A5%2018_00_15.png" alt="MCHOIX 视觉构成作品图" loading="lazy" />
+          <figcaption>MCHOIX 视觉构成</figcaption>
+        </figure>
+      </div>
+
+      <a class="external-link" href="https://www.xiafneg1230.art" target="_blank" rel="noreferrer">查看原作品网站</a>
+    </section>
+
+    <section class="about reveal-section" id="about">
+      <p class="eyebrow">About</p>
+      <h2>关于我</h2>
+      <p>预留个人简介区域，可放职业方向、技能栈、合作方式和个人风格说明。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <p>© 2026 Portfolio. 准备好填充你的精彩作品。</p>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
